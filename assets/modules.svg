@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#d4a62a" stroke-opacity="0.08" stroke-width="1"/></pattern>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d98b"/><stop offset="0.5" stop-color="#d4a62a"/><stop offset="1" stop-color="#8a5f12"/></linearGradient>
+<linearGradient id="goldh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3d98b"/><stop offset="0.5" stop-color="#d4a62a"/><stop offset="1" stop-color="#8a5f12"/></linearGradient>
+<linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3d98b"/><stop offset="0.45" stop-color="#d4a62a"/><stop offset="1" stop-color="#e5232b"/></linearGradient>
+<linearGradient id="redg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c4161c"/><stop offset="1" stop-color="#e5232b"/></linearGradient>
+<linearGradient id="scan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c4161c" stop-opacity="0"/><stop offset="0.5" stop-color="#f3d98b" stop-opacity="0.85"/><stop offset="1" stop-color="#c4161c" stop-opacity="0"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#c4161c" stop-opacity="0.55"/><stop offset="1" stop-color="#c4161c" stop-opacity="0"/></radialGradient>
+<radialGradient id="gg" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#d4a62a" stop-opacity="0.28"/><stop offset="1" stop-color="#d4a62a" stop-opacity="0"/></radialGradient>
+<radialGradient id="core" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff6d8" stop-opacity="1"/><stop offset="0.4" stop-color="#f3d98b" stop-opacity="0.85"/><stop offset="1" stop-color="#d4a62a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1000" height="260" rx="14" fill="#080405"/><rect width="1000" height="260" rx="14" fill="url(#grid)"/>
+<text x="30" y="34" font-family="'Courier New', Consolas, monospace" font-size="15" fill="#d4a62a" letter-spacing="4">// ACTIVE MODULES</text>
+<g transform="translate(30,56)"><rect width="300" height="86" rx="8" fill="#12090b" stroke="#d4a62a" stroke-opacity="0.5"/>
+<path d="M0 0 H22 M0 0 V22" stroke="#e5232b" stroke-width="3" fill="none"/>
+<circle cx="278" cy="22" r="5" fill="#e5232b"><animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/></circle>
+<text x="20" y="36" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="20" fill="#f3d98b" letter-spacing="2">ML CORE</text>
+<text x="20" y="58" font-family="'Courier New', Consolas, monospace" font-size="13" fill="#a89a80">Supervised / Unsupervised</text>
+<rect x="20" y="70" width="260" height="3" rx="1.5" fill="#241416"/>
+<rect x="20" y="70" width="60" height="3" rx="1.5" fill="url(#name)"><animate attributeName="x" values="20;220;20" dur="3.0s" repeatCount="indefinite"/></rect></g>
+<g transform="translate(350,56)"><rect width="300" height="86" rx="8" fill="#12090b" stroke="#d4a62a" stroke-opacity="0.5"/>
+<path d="M0 0 H22 M0 0 V22" stroke="#e5232b" stroke-width="3" fill="none"/>
+<circle cx="278" cy="22" r="5" fill="#e5232b"><animate attributeName="opacity" values="1;0.2;1" dur="1.7s" repeatCount="indefinite"/></circle>
+<text x="20" y="36" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="20" fill="#f3d98b" letter-spacing="2">DEEP LEARNING</text>
+<text x="20" y="58" font-family="'Courier New', Consolas, monospace" font-size="13" fill="#a89a80">Neural Networks</text>
+<rect x="20" y="70" width="260" height="3" rx="1.5" fill="#241416"/>
+<rect x="20" y="70" width="60" height="3" rx="1.5" fill="url(#name)"><animate attributeName="x" values="20;220;20" dur="3.4s" repeatCount="indefinite"/></rect></g>
+<g transform="translate(670,56)"><rect width="300" height="86" rx="8" fill="#12090b" stroke="#d4a62a" stroke-opacity="0.5"/>
+<path d="M0 0 H22 M0 0 V22" stroke="#e5232b" stroke-width="3" fill="none"/>
+<circle cx="278" cy="22" r="5" fill="#e5232b"><animate attributeName="opacity" values="1;0.2;1" dur="2.0s" repeatCount="indefinite"/></circle>
+<text x="20" y="36" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="20" fill="#f3d98b" letter-spacing="2">NLP</text>
+<text x="20" y="58" font-family="'Courier New', Consolas, monospace" font-size="13" fill="#a89a80">Language Models</text>
+<rect x="20" y="70" width="260" height="3" rx="1.5" fill="#241416"/>
+<rect x="20" y="70" width="60" height="3" rx="1.5" fill="url(#name)"><animate attributeName="x" values="20;220;20" dur="3.8s" repeatCount="indefinite"/></rect></g>
+<g transform="translate(30,156)"><rect width="300" height="86" rx="8" fill="#12090b" stroke="#d4a62a" stroke-opacity="0.5"/>
+<path d="M0 0 H22 M0 0 V22" stroke="#e5232b" stroke-width="3" fill="none"/>
+<circle cx="278" cy="22" r="5" fill="#e5232b"><animate attributeName="opacity" values="1;0.2;1" dur="2.3s" repeatCount="indefinite"/></circle>
+<text x="20" y="36" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="20" fill="#f3d98b" letter-spacing="2">COMPUTER VISION</text>
+<text x="20" y="58" font-family="'Courier New', Consolas, monospace" font-size="13" fill="#a89a80">Image Intelligence</text>
+<rect x="20" y="70" width="260" height="3" rx="1.5" fill="#241416"/>
+<rect x="20" y="70" width="60" height="3" rx="1.5" fill="url(#name)"><animate attributeName="x" values="20;220;20" dur="4.2s" repeatCount="indefinite"/></rect></g>
+<g transform="translate(350,156)"><rect width="300" height="86" rx="8" fill="#12090b" stroke="#d4a62a" stroke-opacity="0.5"/>
+<path d="M0 0 H22 M0 0 V22" stroke="#e5232b" stroke-width="3" fill="none"/>
+<circle cx="278" cy="22" r="5" fill="#e5232b"><animate attributeName="opacity" values="1;0.2;1" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="20" y="36" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="20" fill="#f3d98b" letter-spacing="2">GENERATIVE AI</text>
+<text x="20" y="58" font-family="'Courier New', Consolas, monospace" font-size="13" fill="#a89a80">LLMs / Agents</text>
+<rect x="20" y="70" width="260" height="3" rx="1.5" fill="#241416"/>
+<rect x="20" y="70" width="60" height="3" rx="1.5" fill="url(#name)"><animate attributeName="x" values="20;220;20" dur="4.6s" repeatCount="indefinite"/></rect></g>
+<g transform="translate(670,156)"><rect width="300" height="86" rx="8" fill="#12090b" stroke="#d4a62a" stroke-opacity="0.5"/>
+<path d="M0 0 H22 M0 0 V22" stroke="#e5232b" stroke-width="3" fill="none"/>
+<circle cx="278" cy="22" r="5" fill="#e5232b"><animate attributeName="opacity" values="1;0.2;1" dur="2.9s" repeatCount="indefinite"/></circle>
+<text x="20" y="36" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="20" fill="#f3d98b" letter-spacing="2">DSA</text>
+<text x="20" y="58" font-family="'Courier New', Consolas, monospace" font-size="13" fill="#a89a80">Problem Solving</text>
+<rect x="20" y="70" width="260" height="3" rx="1.5" fill="#241416"/>
+<rect x="20" y="70" width="60" height="3" rx="1.5" fill="url(#name)"><animate attributeName="x" values="20;220;20" dur="5.0s" repeatCount="indefinite"/></rect></g>
+<g stroke="#d4a62a" stroke-width="2.5" fill="none" opacity="0.95">
+<path d="M10 32 V10 H32"/><path d="M968 10 H990 V32"/>
+<path d="M10 228 V250 H32"/><path d="M968 250 H990 V228"/></g>
+</svg>

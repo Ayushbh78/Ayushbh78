@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="96" viewBox="0 0 1000 96">
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#d4a62a" stroke-opacity="0.08" stroke-width="1"/></pattern>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d98b"/><stop offset="0.5" stop-color="#d4a62a"/><stop offset="1" stop-color="#8a5f12"/></linearGradient>
+<linearGradient id="goldh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3d98b"/><stop offset="0.5" stop-color="#d4a62a"/><stop offset="1" stop-color="#8a5f12"/></linearGradient>
+<linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3d98b"/><stop offset="0.45" stop-color="#d4a62a"/><stop offset="1" stop-color="#e5232b"/></linearGradient>
+<linearGradient id="redg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c4161c"/><stop offset="1" stop-color="#e5232b"/></linearGradient>
+<linearGradient id="scan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c4161c" stop-opacity="0"/><stop offset="0.5" stop-color="#f3d98b" stop-opacity="0.85"/><stop offset="1" stop-color="#c4161c" stop-opacity="0"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#c4161c" stop-opacity="0.55"/><stop offset="1" stop-color="#c4161c" stop-opacity="0"/></radialGradient>
+<radialGradient id="gg" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#d4a62a" stop-opacity="0.28"/><stop offset="1" stop-color="#d4a62a" stop-opacity="0"/></radialGradient>
+<radialGradient id="core" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff6d8" stop-opacity="1"/><stop offset="0.4" stop-color="#f3d98b" stop-opacity="0.85"/><stop offset="1" stop-color="#d4a62a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1000" height="96" rx="12" fill="#080405"/><rect width="1000" height="96" rx="12" fill="url(#grid)"/>
+<ellipse cx="120" cy="48" rx="320" ry="90" fill="url(#gl)" opacity="0.8"/>
+<g transform="translate(900,48)" opacity="0.2"><circle r="120" fill="none" stroke="#d4a62a" stroke-width="2" stroke-dasharray="3 9"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="50s" repeatCount="indefinite"/></circle><circle r="92" fill="none" stroke="#e5232b" stroke-width="7" stroke-dasharray="70 50 20 50"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="26s" repeatCount="indefinite"/></circle><circle r="60" fill="none" stroke="#d4a62a" stroke-width="3" stroke-dasharray="4 8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/></circle></g>
+<path d="M0 80 H430 L450 66 H700 L716 80 H1000" fill="none" stroke="#d4a62a" stroke-opacity="0.2" stroke-width="1.5"/>
+<path d="M0 80 H430 L450 66 H700 L716 80 H1000" fill="none" stroke="#e5232b" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="18 300"><animate attributeName="stroke-dashoffset" values="0;-1000" dur="5s" repeatCount="indefinite"/></path>
+<path d="M40 30 l12 12 l-12 12 l-12 -12 Z" fill="#e5232b"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></path>
+<text x="72" y="40" font-family="'Courier New', Consolas, monospace" font-size="13" fill="#e5232b" letter-spacing="4">// 05 · OPEN CHANNELS</text>
+<text x="70" y="70" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="800" font-size="30" fill="url(#name)" letter-spacing="4">LET'S CONNECT</text>
+<rect x="0" y="0" width="1000" height="2" fill="url(#scan)"><animate attributeName="y" values="0;96" dur="5s" repeatCount="indefinite"/></rect>
+<g stroke="#d4a62a" stroke-width="2.5" fill="none" opacity="0.95">
+<path d="M8 26 V8 H26"/><path d="M974 8 H992 V26"/>
+<path d="M8 70 V88 H26"/><path d="M974 88 H992 V70"/></g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="50" viewBox="0 0 190 50"><defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#d4a62a" stroke-opacity="0.08" stroke-width="1"/></pattern>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d98b"/><stop offset="0.5" stop-color="#d4a62a"/><stop offset="1" stop-color="#8a5f12"/></linearGradient>
+<linearGradient id="goldh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3d98b"/><stop offset="0.5" stop-color="#d4a62a"/><stop offset="1" stop-color="#8a5f12"/></linearGradient>
+<linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3d98b"/><stop offset="0.45" stop-color="#d4a62a"/><stop offset="1" stop-color="#e5232b"/></linearGradient>
+<linearGradient id="redg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c4161c"/><stop offset="1" stop-color="#e5232b"/></linearGradient>
+<linearGradient id="scan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c4161c" stop-opacity="0"/><stop offset="0.5" stop-color="#f3d98b" stop-opacity="0.85"/><stop offset="1" stop-color="#c4161c" stop-opacity="0"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#c4161c" stop-opacity="0.55"/><stop offset="1" stop-color="#c4161c" stop-opacity="0"/></radialGradient>
+<radialGradient id="gg" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#d4a62a" stop-opacity="0.28"/><stop offset="1" stop-color="#d4a62a" stop-opacity="0"/></radialGradient>
+<radialGradient id="core" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff6d8" stop-opacity="1"/><stop offset="0.4" stop-color="#f3d98b" stop-opacity="0.85"/><stop offset="1" stop-color="#d4a62a" stop-opacity="0"/></radialGradient>
+</defs>
+<clipPath id="c"><rect x="1" y="1" width="188" height="48" rx="8"/></clipPath>
+<rect width="190" height="50" rx="9" fill="#12090b"/>
+<g clip-path="url(#c)"><rect x="-60" y="0" width="50" height="50" fill="#f3d98b" opacity="0.18" transform="skewX(-20)"><animate attributeName="x" values="-60;260" dur="3.2s" repeatCount="indefinite"/></rect></g>
+<rect x="1" y="1" width="188" height="48" rx="8" fill="none" stroke="#d4a62a" stroke-opacity="0.8" stroke-width="1.5"><animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite"/></rect>
+<path d="M1 14 V1 H14" stroke="#e5232b" stroke-width="3" fill="none"/><path d="M176 49 H189 V36" stroke="#e5232b" stroke-width="3" fill="none"/>
+<path d="M22 20.0 l6 5 l-6 5 Z" fill="#e5232b"><animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/></path>
+<text x="40" y="30.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#f3d98b" letter-spacing="3">LINKEDIN</text></svg>
